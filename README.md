@@ -25,7 +25,7 @@ flowchart LR
 | Fetch request stability | SymbiYosys proved that a pending request keeps valid asserted and the address stable |
 | Register file | Both read ports, `x0`, and repeated reset checked in Questa |
 
-[Regression results](docs/verification_results.txt) · [ACT4 revision](https://github.com/riscv/riscv-arch-test/tree/8885b81f0ec407feed6e17ec17da5f8728429357)
+[Regression results](sim/verification_results.txt) · [ACT4 revision](https://github.com/riscv/riscv-arch-test/tree/8885b81f0ec407feed6e17ec17da5f8728429357)
 
 ## Artix-7 implementation
 
