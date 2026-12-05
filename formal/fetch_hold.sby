@@ -1,0 +1,13 @@
+[options]
+mode prove
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv fetch.sv fetch_hold.sv
+prep -top fetch_hold
+
+[files]
+../rtl/fetch.sv
+fetch_hold.sv

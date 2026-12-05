@@ -1,0 +1,13 @@
+/work/
+/build/
+/sim/.venv/
+/formal/fetch_hold/
+__pycache__/
+*.pyc
+*.vcd
+*.wlf
+*.jou
+*.pb
+transcript
+vivado.log
+.Xil/
